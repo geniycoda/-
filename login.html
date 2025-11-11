@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинопоиск - Регистрация</title>
+    <script src="https://kit.fontawesome.com/d88604b95b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Creepster&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-background"></div>
+        <div class="auth-glass">
+            <div class="auth-header">
+                <h1><i class="fa-solid fa-film"></i> Кинопоиск</h1>
+                <p>Присоединяйтесь к нашему сообществу</p>
+            </div>
+            
+            <form class="auth-form" id="registerForm">
+                <div class="form-group">
+                    <label for="username">Имя пользователя</label>
+                    <input type="text" id="username" name="username" required placeholder="Введите имя пользователя">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Введите ваш email">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" name="password" required placeholder="Создайте надежный пароль">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Подтвердите пароль</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Повторите пароль">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox">
+                        <input type="checkbox" required>
+                        <span class="checkmark"></span>
+                        Я согласен с <a href="#">условиями использования</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="auth-btn">
+                    <i class="fa-solid fa-user-plus"></i>
+                    Зарегистрироваться
+                </button>
+                
+                <div class="divider">
+                    <span>или</span>
+                </div>
+                
+                <div class="social-auth">
+                    <button type="button" class="social-btn google">
+                        <i class="fa-brands fa-google"></i>
+                        Продолжить с Google
+                    </button>
+                    <button type="button" class="social-btn vk">
+                        <i class="fa-brands fa-vk"></i>
+                        Продолжить с VK
+                    </button>
+                </div>
+            </form>
+            
+            <div class="auth-footer">
+                <p>Уже есть аккаунт? <a href="login.html">Войти</a></p>
+                <a href="home.html" class="back-link">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Вернуться на главную
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+            if (password !== confirmPassword) {
+                alert('Пароли не совпадают!');
+                return;
+            }
+            alert('Регистрация успешна! Добро пожаловать в Кинопоиск!');
+            window.location.href = 'home.html';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинопоиск - Главная</title>
+    <script src="https://kit.fontawesome.com/d88604b95b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Creepster&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass">
+        <header>
+            <div class="left">
+                <div class="logo">
+                    <h1><i class="fa-solid fa-film"></i> Кинопоиск</h1>
+                </div>
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Поиск фильмов, сериалов, актеров...">
+                </div>
+            </div>
+            <div class="right">
+                <nav>
+                    <a href="home.html" class="active"><i class="fa-solid fa-house"></i> Главная</a>
+                    <a href="serials.html"><i class="fa-solid fa-tv"></i> Сериалы</a>
+                    <a href="films.html"><i class="fa-solid fa-clapperboard"></i> Фильмы</a>
+                    <a href="more.html"><i class="fa-solid fa-ellipsis"></i> Еще</a>
+                </nav>
+                <div class="notification">
+                    <i class="fa-solid fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="user">
+                    <img src=".//img/user-avatar.jpg" alt="Аватар пользователя">
+                    <div class="nick-cont">
+                        <p class="nick">Иван</p>
+                    </div>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <a href="login.html" class="auth-btn">Войти</a>
+            </div>
+        </header>
+        <main>
+            <div class="side-bar">
+                <div class="trailers">
+                    <h2><i class="fa-solid fa-fire"></i> Новые Трейлеры</h2>
+                    <div class="trailer-card">
+                        <div class="trailer-img" style="background-image: url(.//img/trailer1.jpg)">
+                            <div class="play-overlay">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="gradient-line">
+                            <p>Мстители: Финал - Новый трейлер</p>
+                            <div class="trailer-play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="trailer-card">
+                        <div class="trailer-img" style="background-image: url(.//img/trailer2.jpg)">
+                            <div class="play-overlay">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="gradient-line">
+                            <p>Человек-паук: Через вселенные 2</p>
+                            <div class="trailer-play-btn">
+                                <i class="fa-solid fa-play"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="continue">
+                    <h2><i class="fa-solid fa-clock"></i> Продолжить просмотр</h2>
+                    <div class="continue-item">
+                        <img src=".//img/attack-on-titan.jpg" alt="Атака Титанов">
+                        <div class="content">
+                            <p class="name">Атака Титанов</p>
+                            <p class="seria">Серия 4 • 45:12</p>
+                        </div>
+                        <div class="conti-play-btn">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="continue-item">
+                        <img src=".//img/stranger-things.jpg" alt="Очень странные дела">
+                        <div class="content">
+                            <p class="name">Очень странные дела</p>
+                            <p class="seria">Серия 3 • 32:45</p>
+                        </div>
+                        <div class="conti-play-btn">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="continue-item">
+                        <img src=".//img/game-of-thrones.jpg" alt="Игра Престолов">
+                        <div class="content">
+                            <p class="name">Игра Престолов</p>
+                            <p class="seria">Серия 6 • 55:20</p>
+                        </div>
+                        <div class="conti-play-btn">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="main-content">
+                <div class="banner">
+                    <div class="banner-overlay"></div>
+                    <div class="banner-content">
+                        <div class="left-ins">
+                            <div class="tags">
+                                <span>Анимация</span>
+                                <span>Приключения</span>
+                                <span>Комедия</span>
+                            </div>
+                            <h1>Человек-паук: <br>Через вселенные</h1>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <span>8.4/10</span>
+                                <span class="year">2023</span>
+                                <span class="duration">2h 16m</span>
+                            </div>
+                            <p class="desc">Захватывающее путешествие через мультивселенную, где разные версии Человека-паука объединяются, чтобы спасти реальность от разрушения.</p>
+                            <div class="btns">
+                                <a href="#" class="watch">
+                                    <i class="fa-solid fa-play"></i>
+                                    Смотреть сейчас
+                                </a>
+                                <a href="#" class="download">
+                                    <i class="fa-solid fa-download"></i>
+                                    Скачать
+                                </a>
+                                <a href="#" class="more">
+                                    <i class="fa-solid fa-plus"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="right-ins">
+                            <button class="nav-btn prev">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <button class="nav-btn next">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <section class="trends-section">
+                    <div class="section-header">
+                        <h2>Популярные сейчас</h2>
+                        <a href="#" class="see-all">Смотреть все <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="trends-grid">
+                        <div class="trend-card">
+                            <div class="card-image" style="background-image: url(.//img/lotr.jpg)">
+                                <div class="card-overlay">
+                                    <div class="rating">8.9</div>
+                                    <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p class="genre">Фэнтези • Приключения</p>
+                                <h3>Властелин Колец</h3>
+                                <p class="desc">Эпическое путешествие по Средиземью с хоббитом Фродо</p>
+                                <a href="#" class="more-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="trend-card">
+                            <div class="card-image" style="background-image: url(.//img/avatar.jpg)">
+                                <div class="card-overlay">
+                                    <div class="rating">7.8</div>
+                                    <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p class="genre">Фантастика • Боевик</p>
+                                <h3>Аватар</h3>
+                                <p class="desc">Исследование планеты Пандора и её удивительных обитателей</p>
+                                <a href="#" class="more-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="trend-card">
+                            <div class="card-image" style="background-image: url(.//img/inception.jpg)">
+                                <div class="card-overlay">
+                                    <div class="rating">8.8</div>
+                                    <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p class="genre">Триллер • Фантастика</p>
+                                <h3>Начало</h3>
+                                <p class="desc">Проникновение в сны с целью кражи идей и информации</p>
+                                <a href="#" class="more-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="trend-card">
+                            <div class="card-image" style="background-image: url(.//img/dune.jpg)">
+                                <div class="card-overlay">
+                                    <div class="rating">8.0</div>
+                                    <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p class="genre">Фантастика • Драма</p>
+                                <h3>Дюна</h3>
+                                <p class="desc">Битва за контроль над пустынной планетой и её ресурсами</p>
+                                <a href="#" class="more-link">Подробнее <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="new-releases">
+                    <div class="section-header">
+                        <h2>Новые релизы</h2>
+                        <a href="#" class="see-all">Смотреть все <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                    <div class="releases-grid">
+                        <div class="release-card">
+                            <div class="release-poster" style="background-image: url(.//img/oppenheimer.jpg)"></div>
+                            <div class="release-info">
+                                <h4>Оппенгеймер</h4>
+                                <p>2023 • Биография</p>
+                            </div>
+                        </div>
+                        <div class="release-card">
+                            <div class="release-poster" style="background-image: url(.//img/barbie.jpg)"></div>
+                            <div class="release-info">
+                                <h4>Барби</h4>
+                                <p>2023 • Комедия</p>
+                            </div>
+                        </div>
+                        <div class="release-card">
+                            <div class="release-poster" style="background-image: url(.//img/john-wick4.jpg)"></div>
+                            <div class="release-info">
+                                <h4>Джон Уик 4</h4>
+                                <p>2023 • Боевик</p>
+                            </div>
+                        </div>
+                        <div class="release-card">
+                            <div class="release-poster" style="background-image: url(.//img/guardians3.jpg)"></div>
+                            <div class="release-info">
+                                <h4>Стражи Галактики 3</h4>
+                                <p>2023 • Фантастика</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
